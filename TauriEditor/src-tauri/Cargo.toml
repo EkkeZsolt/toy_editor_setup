@@ -1,0 +1,18 @@
+[package]
+name = "toy-studio"
+version = "0.2.0"
+description = "A local editor for the Toy language"
+authors = ["Toy Studio"]
+edition = "2021"
+
+[lib]
+name = "toy_studio_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

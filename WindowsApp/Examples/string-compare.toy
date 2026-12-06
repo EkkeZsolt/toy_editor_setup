@@ -1,0 +1,8 @@
+// Strings can be checked for equality with == and !=.
+str password = "toy";
+
+if (password == "toy") {
+    print "The word matches.";
+} else {
+    print "The word does not match.";
+}

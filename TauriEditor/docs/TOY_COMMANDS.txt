@@ -1,0 +1,84 @@
+TOY LANGUAGE QUICK REFERENCE
+============================
+
+DATA TYPES
+----------
+i32     whole signed 32-bit number
+f32     decimal number
+str     text
+
+Declare a variable (each name may be declared only once):
+    i32 score;
+    f32 average = 82.5;
+    str name = "Mira";
+
+Assign a value later:
+    score = 90;
+
+An f32 variable can receive an i32 value. An i32 variable cannot receive an
+f32 value. Variables declared inside a block are not local: blocks share the
+same symbol table, so do not redeclare a name inside if/else or while.
+
+INPUT AND OUTPUT
+----------------
+    print "Hello";
+    print score;
+    read score;
+
+Declare a variable before using read. Enter one value per line in the editor's
+Program Input box. Reading str accepts one word (no spaces).
+
+ARITHMETIC
+----------
+    a + b       addition
+    a - b       subtraction
+    a * b       multiplication
+    a / b       division
+    a % b       remainder; both values must be i32
+    -a          unary minus
+
+Parentheses can group expressions: (2 + 3) * 4.
+
+COMPARISON AND LOGIC
+-------------------
+    a < b       a > b       a <= b       a >= b
+    a == b      a != b
+    a && b      logical AND
+    a || b      logical OR
+    !a          logical NOT
+
+Conditions are numeric: zero means false and any nonzero value means true.
+Strings support == and !=. Ordered comparisons require numbers.
+
+CONDITIONALS
+------------
+    if (score >= 50) {
+        print "Passed";
+    } else {
+        print "Try again";
+    }
+
+An else-if can be written by placing another if inside the else block.
+
+WHILE LOOP
+----------
+    i32 count = 3;
+    while (count > 0) {
+        print count;
+        count = count - 1;
+    }
+
+COMMENTS AND SYNTAX
+-------------------
+    // This is a comment until the end of the line.
+
+End declarations, assignments, print, and read statements with a semicolon.
+Conditions use parentheses. Blocks use braces. Text uses double quotes;
+common escapes include \n, \t, and \r. Decimal values may use an exponent,
+for example 1.25 or 2e3.
+
+NOT IMPLEMENTED
+---------------
+for loops, functions, arrays, local/block scopes, string concatenation,
+booleans as a separate type, and C/bytecode generation are not in this Toy
+interpreter yet. The word int is rejected; use i32 instead.

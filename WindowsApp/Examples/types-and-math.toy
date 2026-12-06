@@ -1,0 +1,13 @@
+// i32 stores whole numbers; f32 stores decimal numbers; str stores text.
+i32 boxes = 4;
+f32 price = 2.5;
+f32 total = boxes * price;
+str label = "Total price:";
+
+print label;
+print total;
+print 17 % 5;
+
+// Reassign a variable with =.
+boxes = boxes + 1;
+print boxes;

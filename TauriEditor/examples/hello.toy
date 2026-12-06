@@ -1,0 +1,4 @@
+// Print text and a variable.
+str name = "Toy learner";
+print "Hello,";
+print name;

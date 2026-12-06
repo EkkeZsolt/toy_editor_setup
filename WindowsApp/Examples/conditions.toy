@@ -1,0 +1,15 @@
+// Comparison and logical operators produce numeric true/false values.
+i32 temperature = 22;
+i32 raining = 0;
+
+if (temperature >= 20 && !raining) {
+    print "A good day to go out.";
+} else {
+    print "Take a jacket or an umbrella.";
+}
+
+if (temperature < 0 || temperature > 35) {
+    print "Extreme temperature.";
+} else {
+    print "Temperature is in the usual range.";
+}

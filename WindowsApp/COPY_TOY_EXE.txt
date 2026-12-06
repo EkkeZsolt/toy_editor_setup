@@ -1,0 +1,1 @@
+After running make windows on Fedora, copy the resulting toy.exe into this folder next to toy-studio.exe.

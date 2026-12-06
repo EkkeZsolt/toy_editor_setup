@@ -1,0 +1,18 @@
+// Type one word and one whole number in the Program Input box.
+str name;
+i32 score;
+
+print "Enter your name, then your score:";
+read name;
+read score;
+
+print "Name:";
+print name;
+print "Score:";
+print score;
+
+if (score >= 50) {
+    print "Passed.";
+} else {
+    print "Try again.";
+}

@@ -1,0 +1,33 @@
+// Full tour: types, assignment, arithmetic, input, conditions, and loops.
+str name;
+i32 age;
+f32 study_hours = 1.5;
+
+print "Enter one name and one age in Program Input.";
+read name;
+read age;
+
+i32 next_age = age + 1;
+f32 total_hours = study_hours * 2;
+
+print "Hello,";
+print name;
+print "Your age next year:";
+print next_age;
+print "Two study sessions total:";
+print total_hours;
+print "17 modulo 5:";
+print 17 % 5;
+
+if (age >= 18 && age <= 120) {
+    print "You are an adult.";
+} else {
+    print "You are under 18, or the sample age is outside the expected range.";
+}
+
+i32 countdown = 3;
+while (countdown > 0) {
+    print countdown;
+    countdown = countdown - 1;
+}
+print "Done!";

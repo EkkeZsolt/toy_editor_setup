@@ -1,0 +1,31 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Toy Studio",
+  "version": "0.2.0",
+  "identifier": "dev.toystudio.editor",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Toy Studio",
+        "width": 1180,
+        "height": 780,
+        "minWidth": 850,
+        "minHeight": 600,
+        "resizable": true
+      }
+    ],
+    "security": { "csp": null }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "shortDescription": "A local editor for the Toy language",
+    "longDescription": "A local code editor with live checks and offline smart completions."
+  }
+}
